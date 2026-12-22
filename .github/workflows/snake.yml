@@ -1,14 +1,10 @@
 name: Generate snake animation
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "15 2,14 * * *" # Every 12 hours at 02:15 and 14:15 UTC
 
   workflow_dispatch:
-
-  push:
-    branches:
-    - main
 
 jobs:
   generate:

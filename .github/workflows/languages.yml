@@ -1,14 +1,10 @@
 name: Generate languages card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "0 0 * * *" # Runs once daily at midnight
+  schedule:
+    - cron: "15 0 * * *" # Daily at 00:15 UTC
 
   workflow_dispatch:
-
-  push:
-    branches:
-    - main
 
 jobs:
   generate:
